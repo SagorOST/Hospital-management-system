@@ -3,7 +3,6 @@
 A web-based hospital management system that helps manage patients, doctors, appointments, and hospital records in one centralized platform.
 
 🔗 **Live Demo:**<a href="https://github.com/Sagordev1/Hospital-management-system">
-<img src="https://img.shields.io/badge/View_Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 ---
